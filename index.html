@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OzWoods נגרות</title>
+<meta name="claude:search" content="אתר תדמית ופורטפוליו בעברית לנגרייה לריהוט פנים בהתאמה אישית: מטבחים, ארונות, שידות וקירות טלוויזיה, גם בעבודה מול מעצבות פנים. עיצוב משבצות מעוגלות בגווני שמנת, ירוק מרווה וכתום חם, עם גלריית עבודות שבה מחליקים בין כמה תמונות של כל פרויקט, תהליך עבודה, סוגי עץ, אודות וטופס יצירת קשר.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE a confident small workshop: friendly, clear, crafted
+   IDEA a cabinet of tiles: every section is a set of rounded panels, like doors on a built-in unit
+   PICTURE illustrated furniture scenes (kitchen, wardrobe, dresser, TV wall) standing in for real photos
+   COLOUR cream ground, sage support, terracotta accent, deep olive-black panels
+   TYPE Rubik 800 headings + Rubik body
+   LAYOUT bento hero (title + kitchen), steps row, gallery with per-project swipe carousels, services, process, materials, about, contact, footer */
+:root{color-scheme:light;--bg:#efeee7;--card:#fff;--soft:#efeee7;--ink:#22261f;--mute:#5d6258;--sage:#8f9e86;--sageL:#e3e8dc;--sageInk:#45573c;--terra:#d08a5f;--terraL:#f4e6dc;--terraInk:#9c5a33;--deep:#22261f;--deepInk:#efeee7;--line:#22261f1f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+html{background:#efeee7}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,76px);font-weight:800;letter-spacing:-.02em}
+h1 span{color:var(--terra)}
+h2{font-size:clamp(32px,3.8vw,52px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.wrap{max-width:1392px;margin-inline:auto;padding-inline:clamp(12px,1.8vw,24px)}
+.t{background:var(--card);border-radius:28px;overflow:hidden;position:relative}
+.sec{margin-top:16px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:var(--sageL);color:var(--sageInk);border-radius:30px;padding:7px 15px;font-size:14px;font-weight:500;margin-bottom:16px}
+.badge:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage)}
+.sub{font-size:17px;color:var(--mute);max-width:52ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:40px;background:var(--terra);color:#fff;font-weight:500;border:0;white-space:nowrap}
+.btn.dk{background:var(--deep);color:var(--deepInk)}
+.ph{font-size:13px;color:var(--mute)}
+/* nav */
+header{position:sticky;top:0;z-index:20;padding-top:12px;background:linear-gradient(var(--bg) 70%,transparent)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--card);border-radius:22px;padding:10px 12px 10px 22px;box-shadow:0 6px 24px #0000000d}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:23px;white-space:nowrap}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--terra);position:relative;flex:none}
+.logo i:after{content:"";position:absolute;inset:9px;border:3px solid #fff;border-radius:50%}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{padding:10px 16px;border-radius:30px;font-size:15px;white-space:nowrap}
+.links a:hover,.links a.on{background:var(--deep);color:var(--deepInk)}
+.mcta{display:none}
+.burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:48px;height:48px;border-radius:14px;border:0;background:var(--soft)}
+.burger i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+nav.open .burger i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}nav.open .burger i:nth-child(2){opacity:0}nav.open .burger i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:4px}
+.title{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:520px}
+.title .sub{font-size:18px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.acts .btn.ghost{background:var(--soft);color:var(--ink)}
+.himg{min-height:420px}
+.himg svg,.im svg,.sl svg,.sw svg{position:absolute;inset:0;width:100%;height:100%}
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.f{padding:26px;border-radius:24px;background:var(--card)}
+.ic{width:46px;height:46px;border-radius:14px;background:var(--terraL);color:var(--terraInk);display:grid;place-items:center;font-size:20px;font-weight:700;margin-bottom:20px}
+.f h3{font-size:19px}.f p{font-size:14px;color:var(--mute);margin-top:4px}
+/* section head */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;padding:clamp(26px,3.4vw,48px)}
+/* gallery */
+.gal{padding-bottom:clamp(24px,3.4vw,48px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:0;background:var(--soft);padding:10px 18px;border-radius:30px;font-size:14.5px;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--deep);color:var(--deepInk)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-inline:clamp(16px,3.4vw,48px)}
+.card[hidden]{display:none}
+.car{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--soft)}
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;position:relative;cursor:zoom-in}
+.ar{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#ffffffee;color:#22261f;display:grid;place-items:center;font-size:18px;box-shadow:0 4px 14px #0002;opacity:.92}
+.ar.nx{left:12px}.ar.pv{right:12px}
+.ar:disabled{opacity:0;pointer-events:none}
+.dots{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:6px;background:#0006;padding:6px 9px;border-radius:20px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.5;transition:.2s}
+.dots i.on{opacity:1;width:18px;border-radius:4px}
+.cnt{position:absolute;top:12px;right:12px;background:#0007;color:#fff;font-size:12.5px;padding:4px 10px;border-radius:20px}
+.info{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 6px 0}
+.info p{font-size:14px;color:var(--mute);margin-top:2px}
+.chip{font-size:12.5px;background:var(--terraL);color:var(--terraInk);padding:6px 12px;border-radius:20px;font-weight:500;white-space:nowrap}
+.gal .ph{padding:22px clamp(16px,3.4vw,48px) 0}
+/* lightbox */
+dialog{border:0;padding:0;border-radius:26px;width:min(1100px,94vw);max-height:92vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0b0d0acc}
+.lb{display:grid;grid-template-columns:minmax(0,1fr) 300px}
+.lb .car{border-radius:0;aspect-ratio:auto;height:min(640px,70vh)}
+.lb .sl{cursor:default}
+.lbside{padding:30px 28px;display:flex;flex-direction:column;gap:12px}
+.lbside h3{font-size:26px}
+.x{align-self:flex-end;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:18px}
+.lbside dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:14.5px;margin:8px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.lbside dt{color:var(--mute)}.lbside dd{margin:0}
+.lbside .btn{margin-top:auto}
+.thumbs{grid-column:1/-1;display:flex;gap:10px;padding:14px;overflow-x:auto;background:var(--soft)}
+.thumbs button{flex:none;width:96px;height:66px;border-radius:10px;overflow:hidden;border:0;padding:0;opacity:.55;position:relative}
+.thumbs button.on{opacity:1;outline:2px solid var(--terra);outline-offset:2px}
+.thumbs svg{position:absolute;inset:0;width:100%;height:100%}
+/* band cta */
+.band{background:var(--deep);color:var(--deepInk);border-radius:28px;padding:clamp(26px,3.4vw,44px) clamp(26px,3.6vw,52px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:16px}
+.band h3{font-size:clamp(24px,2.6vw,34px);font-weight:800}.band p{opacity:.75;margin-top:6px}
+/* services */
+.svc{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:16px;margin-top:16px}
+.s{display:flex;flex-direction:column}
+.s .im{height:180px;border-radius:20px;overflow:hidden;margin:12px 12px 0;position:relative}
+.s .bd{padding:18px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.s .bd p{font-size:14.5px;color:var(--mute)}
+.s.big{grid-row:1/3}.s.big .im{height:auto;flex:1;min-height:300px}.s.big .bd{flex:none}.s.big h3{font-size:28px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags span{font-size:13px;background:var(--soft);padding:6px 11px;border-radius:20px}
+.s.des{background:var(--sage);color:#fff}.s.des .bd p{color:#ffffffd9}.s.des .tags span{background:#ffffff2b}
+.s.des .bd{justify-content:flex-end;padding:30px}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding:0 clamp(16px,2.4vw,28px) clamp(20px,2.8vw,36px);list-style:none;margin:0;position:relative}
+.st{background:var(--soft);border-radius:22px;padding:22px 22px 24px;position:relative}
+.st .n{width:48px;height:48px;border-radius:50%;background:var(--card);border:2px solid var(--terra);color:var(--terra);display:grid;place-items:center;font-weight:800;font-size:19px;margin-bottom:16px}
+.st.on{background:var(--deep);color:var(--deepInk)}.st.on .n{background:var(--terra);color:#fff}
+.st p{font-size:14.5px;opacity:.75;margin-top:8px}
+.st .tm{display:inline-block;margin-top:12px;font-size:12.5px;background:var(--card);padding:5px 10px;border-radius:20px;color:var(--sageInk)}
+.st.on .tm{background:#ffffff1f;color:var(--deepInk)}
+/* materials */
+.mats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:16px}
+.m{padding:12px 12px 18px}
+.m .sw{height:190px;border-radius:18px;overflow:hidden;position:relative}
+.m .sw b{position:absolute;bottom:10px;right:10px;background:#fff;color:#22261f;border-radius:20px;padding:5px 11px;font-size:12.5px;font-weight:500}
+.m h3{margin:14px 8px 0}.m .tone{font-size:13.5px;color:var(--terraInk);margin:4px 8px 0;font-weight:500}
+.m p{font-size:14.5px;color:var(--mute);margin:6px 8px 0}
+.paint{display:grid;grid-template-columns:1fr 1fr;height:100%}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;margin-top:16px}
+.abt{padding:clamp(28px,3.4vw,48px)}
+.abt h2{margin-bottom:18px}
+.abt p{font-size:17px;color:var(--mute);margin-bottom:12px;max-width:60ch}
+.abimg{grid-row:span 2;min-height:520px}
+.abcol{display:flex;flex-direction:column;gap:16px}
+.founder{display:flex;gap:16px;align-items:center;padding:22px 26px}
+.av{width:68px;height:68px;border-radius:50%;background:var(--sageL);display:grid;place-items:center;font-size:12px;color:var(--sageInk);border:2px dashed var(--sage);flex:none}
+.founder p{font-size:14px;color:var(--mute)}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.v{background:var(--card);border-radius:22px;padding:20px 22px}.v b{display:block;font-size:17px}.v span{font-size:14px;color:var(--mute)}
+/* contact */
+.contact{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:16px}
+form{padding:clamp(26px,3.4vw,44px) clamp(22px,3.4vw,48px)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+label.fl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+input,textarea{font:inherit;font-size:16px;background:var(--soft);color:var(--ink);border:2px solid transparent;border-radius:16px;padding:14px 18px;width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--terra)}
+textarea{min-height:120px;resize:vertical}
+.full{grid-column:1/-1}
+.pick{display:flex;gap:8px;flex-wrap:wrap;border:0;padding:0;margin:0}
+.pick legend{font-size:14px;font-weight:500;margin-bottom:8px;padding:0}
+.pick label{cursor:pointer}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:30px;border:1.5px solid var(--line);font-size:14.5px}
+.pick input:checked+span{background:var(--deep);color:var(--deepInk);border-color:var(--deep)}
+.pick input:focus-visible+span{outline:3px solid var(--terra);outline-offset:2px}
+.up{display:block;border:2px dashed var(--sage);border-radius:16px;padding:18px;text-align:center;color:var(--sageInk);font-size:14.5px;background:var(--sageL);cursor:pointer}
+.up input{display:none}
+.msg{grid-column:1/-1;font-size:14.5px;border-radius:14px;padding:12px 16px;display:none}
+.msg.show{display:block;background:var(--sageL);color:var(--sageInk)}
+.msg.err{display:block;background:var(--terraL);color:var(--terraInk)}
+.cinfo{background:var(--deep);color:var(--deepInk);padding:clamp(26px,3.4vw,44px) clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:12px}
+.cinfo h3{font-size:26px;margin-bottom:8px}
+.row{display:flex;gap:14px;align-items:center;background:#ffffff10;border-radius:18px;padding:14px 16px}
+.row .ri{width:44px;height:44px;border-radius:14px;background:var(--terra);display:grid;place-items:center;flex:none}
+.row .ri svg{width:20px;height:20px}
+.row small{display:block;font-size:13px;opacity:.65}.row b{font-size:17px;font-weight:500;white-space:nowrap}
+.cinfo .btn{margin-top:auto;background:var(--sage)}
+.cinfo .ph{color:#efeee7a0}
+footer{background:var(--card);border-radius:28px;padding:28px 36px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin:16px 0 24px}
+footer ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px;color:var(--mute);flex-wrap:wrap}
+footer small{font-size:13px;color:var(--mute)}
+/* responsive */
+@media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:1fr 1fr}.s.big{grid-column:1/-1;grid-row:auto}.s.big .im{min-height:280px}.proc{grid-template-columns:repeat(3,minmax(0,1fr))}.mats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.hero,.about,.contact{grid-template-columns:1fr}.title{min-height:0}.himg{min-height:300px}.steps4{grid-template-columns:1fr 1fr}.abimg{grid-row:auto;min-height:320px}.lb{grid-template-columns:1fr}.lb .car{height:min(420px,55vh)}nav{flex-wrap:wrap;padding:10px 12px 10px 18px}nav>.btn{display:none}.burger{display:flex}.links{display:none;order:3;width:100%;flex-direction:column;gap:2px;padding:8px 0 6px;margin-top:8px;border-top:1px solid var(--line)}nav.open .links{display:flex}.links a{padding:14px 16px;font-size:17px;border-radius:14px}.links .mcta{display:flex;margin-top:8px;color:#fff}.links .mcta:hover{background:var(--terra);color:#fff}}
+@media(max-width:600px){.cards,.svc,.fg,.vals{grid-template-columns:1fr}.proc{grid-template-columns:1fr}.mats{grid-template-columns:1fr 1fr}.m .sw{height:130px}nav .btn{padding:0 16px;font-size:14px}.title .sub{font-size:16.5px}.acts .btn{flex:1 1 auto;white-space:normal;text-align:center;padding:12px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="ניווט ראשי">
+ <a class="logo" href="#top"><i></i>OzWoods</a>
+ <div class="links" id="menu"><a href="#portfolio">עבודות</a><a href="#services">שירותים</a><a href="#process">תהליך</a><a href="#materials">חומרים</a><a href="#about">אודות</a><a href="#contact">צור קשר</a><a class="btn mcta" href="#contact">ספרו לנו על הפרויקט</a></div>
+ <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="פתיחת תפריט"><i></i><i></i><i></i></button>
+ <a class="btn" href="#contact">ספרו לנו על הפרויקט</a>
+</nav></div></header>
+<main class="wrap" id="top">
+<section class="hero">
+ <div class="t title">
+  <div><div class="badge">נגרות פנים בהתאמה אישית</div><h1>בונים את<br>הבית <span>לפי מידה.</span></h1></div>
+  <p class="sub">מטבחים, ארונות ושידות שנמדדים אצלכם, מתוכננים יחד איתכם או עם מעצבת הפנים, ונבנים בנגרייה שלנו.</p>
+  <div class="acts"><a class="btn" href="#contact">לתיאום פגישת מדידה</a><a class="btn ghost" href="#portfolio">לעבודות שלנו</a></div>
+ </div>
+ <div class="t himg" data-scene="kitchen|sage|50,0,700,580|5" role="img" aria-label="איור: מטבח בגוון מרווה עם מנורות תלויות"></div>
+</section>
+<div class="steps4">
+ <div class="f"><div class="ic">1</div><h3>מדידה בבית</h3><p>כל פריט נבנה למקום שלו</p></div>
+ <div class="f"><div class="ic">2</div><h3>הדמיה על המסך</h3><p>רואים לפני שחותכים קרש</p></div>
+ <div class="f"><div class="ic">3</div><h3>בנייה בנגרייה</h3><p>עץ, גימור וחיבורים מדויקים</p></div>
+ <div class="f"><div class="ic">4</div><h3>הובלה והתקנה</h3><p>אותו צוות מההתחלה ועד הסוף</p></div>
+</div>
+
+<section class="t sec gal" id="portfolio">
+ <div class="sh"><div><div class="badge">פורטפוליו</div><h2>העבודות שלנו</h2><p class="sub" style="margin-top:10px">החליקו או לחצו על החיצים כדי לראות כל פרויקט מכמה זוויות. לחיצה על תמונה פותחת את הפרטים.</p></div>
+  <div class="chips" role="group" aria-label="סינון עבודות"><button aria-pressed="true" data-f="all">הכל</button><button aria-pressed="false" data-f="kitchen">מטבחים</button><button aria-pressed="false" data-f="closet">ארונות</button><button aria-pressed="false" data-f="dresser">שידות</button><button aria-pressed="false" data-f="wall">ספריות וקירות</button></div></div>
+ <div class="cards" id="cards"></div>
+ <p class="ph">התמונות הן איורים זמניים. כאן ייכנסו הצילומים האמיתיים של העבודות.</p>
+</section>
+
+<div class="band"><div><h3>יש לכם שרטוט ממעצבת הפנים?</h3><p>שלחו לנו את התוכנית ונחזור עם הצעה תוך יום עבודה.</p></div><a class="btn" href="#contact">שליחת שרטוט <span aria-hidden="true">←</span></a></div>
+
+<section class="sec" id="services">
+ <div class="t sh"><div><div class="badge">מה אנחנו בונים</div><h2>ריהוט פנים בהתאמה אישית</h2></div><p class="sub">כל פרויקט מתחיל במדידה אצלכם בבית ונגמר בהתקנה. באמצע: דוגמאות חומר, שרטוטים והקפדה על כל חיבור.</p></div>
+ <div class="svc">
+  <article class="t s big"><div class="im" data-scene="kitchen|oak|60,40,680,520|2"></div><div class="bd"><h3>מטבחים</h3><p>מטבח שתוכנן סביב איך שאתם מבשלים: חזיתות בעיצוב אישי, אי מטבח ופתרונות אחסון חכמים בכל פינה.</p><div class="tags"><span>חזיתות עץ, פורניר או צבע</span><span>אי מטבח ומזווה</span><span>שילוב עם משטח אבן</span></div></div></article>
+  <article class="t s"><div class="im" data-scene="wardrobe|sage|120,40,560,420|4"></div><div class="bd"><h3>ארונות וחדרי ארונות</h3><p>ארונות קיר וחדרי ארונות מקיר לקיר ועד התקרה, עם חלוקה פנימית לפי מה שאתם שומרים.</p></div></article>
+  <article class="t s"><div class="im" data-scene="dresser|walnut|150,220,500,300|6"></div><div class="bd"><h3>שידות ורהיטים מעוצבים</h3><p>שידות, מזנונים, קונסולות ושידות לילה. פריט אחד שמשנה את כל החדר.</p></div></article>
+  <article class="t s"><div class="im" data-scene="tv|oak|80,120,640,400|8"></div><div class="bd"><h3>ספריות וקירות טלוויזיה</h3><p>ספריות, נישות וקירות טלוויזיה שמסתירים כבלים ומנצלים גם את הקירות הקשים בבית.</p></div></article>
+  <article class="t s des"><div class="bd"><h3 style="font-size:25px">עבודה מול מעצבות פנים</h3><p>מקבלים את התוכנית של המעצבת ובונים אותה בדיוק, עם ייעוץ על חומרים ופרזול כבר בשלב התכנון.</p><div class="tags"><span>ביצוע לפי שרטוט</span><span>ייעוץ חומרים ופרזול</span><span>תיאום מול אנשי המקצוע</span></div></div></article>
+ </div>
+</section>
+
+<section class="t sec" id="process">
+ <div class="sh"><div><div class="badge">מהמדידה ועד ההתקנה</div><h2>חמישה שלבים, בלי הפתעות</h2></div><p class="sub">בכל שלב אתם יודעים בדיוק מה קורה ומה הצעד הבא.</p></div>
+ <ol class="proc">
+  <li class="st"><div class="n">1</div><h3>שיחת היכרות</h3><p>מספרים מה אתם צריכים, שולחים תמונות של החלל ומקבלים כיוון ראשוני למחיר.</p><span class="tm">טלפון או וואטסאפ</span></li>
+  <li class="st"><div class="n">2</div><h3>מדידה בבית</h3><p>מגיעים אליכם, מודדים, מביאים דוגמאות עץ ומדברים על הפרטים.</p><span class="tm">פגישה אצלכם</span></li>
+  <li class="st on"><div class="n">3</div><h3>שרטוט והצעת מחיר</h3><p>מקבלים הדמיה ושרטוט עם מידות, סוג עץ, גימור ומחיר סופי.</p><span class="tm">רואים לפני שחותכים</span></li>
+  <li class="st"><div class="n">4</div><h3>בנייה בנגרייה</h3><p>חותכים, מחברים, מלטשים ומשמנים. אפשר לבוא לראות את העבודה בדרך.</p><span class="tm">בנגרייה שלנו</span></li>
+  <li class="st"><div class="n">5</div><h3>הובלה והתקנה</h3><p>מביאים, מרכיבים ומתקינים, ומשאירים אצלכם הוראות טיפול בעץ.</p><span class="tm">אותו צוות</span></li>
+ </ol>
+</section>
+
+<section class="sec" id="materials">
+ <div class="t sh"><div><div class="badge">עץ וגימור</div><h2>באיזה עץ לבחור?</h2></div><p class="sub">כל חומר מתנהג אחרת: בצבע, בקשיות ובאופן שבו הוא מזדקן. בפגישה נביא דוגמאות אמיתיות למגע.</p></div>
+ <div class="mats">
+  <div class="t m"><div class="sw" data-sw="#c9965c|3"><b>הכי מבוקש</b></div><h3>אלון</h3><div class="tone">בהיר-דבש, סיבים בולטים</div><p>קשה ועמיד. למטבחים, ארונות ושידות.</p></div>
+  <div class="t m"><div class="sw" data-sw="#6b4630|5"></div><h3>אגוז אמריקאי</h3><div class="tone">חום שוקולד עמוק</div><p>יוקרתי וחם. לרהיטים מרכזיים.</p></div>
+  <div class="t m"><div class="sw" data-sw="#e2cba4|7"></div><h3>אשור</h3><div class="tone">בהיר ואחיד</div><p>חלק ונקי. לארונות ומראה סקנדינבי.</p></div>
+  <div class="t m"><div class="sw" data-sw="#a9603a|9"></div><h3>דובדבן</h3><div class="tone">אדמדם, מתכהה עם השנים</div><p>חם ואלגנטי. לשידות ומזנונים.</p></div>
+  <div class="t m"><div class="sw"><div class="paint"><i style="background:#8f9e86"></i><i style="background:#efe9df"></i><i style="background:#3b3835"></i><i style="background:#d08a5f"></i></div></div><h3>חזיתות בצבע</h3><div class="tone">כל גוון מהמניפה</div><p>צבע מט. למטבחים מודרניים וחדרי ילדים.</p></div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="t abt"><div class="badge">הסיפור שלנו</div><h2>נגרייה קטנה,<br>הקפדה גדולה</h2>
+  <p>OzWoods נולדה מאהבה פשוטה לעץ: לריח של אלון טרי, לחיבור שנסגר בדיוק, ולרהיט שנראה כאילו תמיד היה חלק מהבית.</p>
+  <p>אנחנו עובדים ישירות מול לקוחות פרטיים וגם לצד מעצבות ומעצבי פנים, ויודעים לקחת שרטוט ולהפוך אותו לרהיט מדויק, בלי פשרות על הפרטים.</p>
+  <p class="ph">טקסט זמני. נעדכן עם הסיפור האמיתי, שנות הניסיון ואזור הנגרייה.</p></div>
+ <div class="t abimg" data-scene="dresser|oak|120,20,560,560|11" role="img" aria-label="איור: שידה מעץ אלון עם מנורה ותמונה"></div>
+ <div class="abcol">
+  <div class="t founder"><div class="av">תמונה</div><div><h3>שם המייסד</h3><p>נגר ומייסד OzWoods. פרטים יתווספו בהמשך.</p></div></div>
+  <div class="vals"><div class="v"><b>שום דבר מקטלוג</b><span>כל פריט נמדד ונבנה מחדש</span></div><div class="v"><b>צוות אחד</b><span>מהמדידה ועד ההתקנה</span></div></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <form class="t" id="form" novalidate>
+  <div class="badge">נחזור אליכם תוך יום עבודה</div><h2>בואו נדבר על הפרויקט שלכם</h2>
+  <div class="fg">
+   <label class="fl">שם מלא<input id="f-name" name="name" autocomplete="name" required></label>
+   <label class="fl">טלפון<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right" required></label>
+   <fieldset class="pick full"><legend>מה תרצו לבנות?</legend>
+    <label><input type="radio" name="kind" value="מטבח" checked><span>מטבח</span></label>
+    <label><input type="radio" name="kind" value="ארון"><span>ארון</span></label>
+    <label><input type="radio" name="kind" value="שידה"><span>שידה</span></label>
+    <label><input type="radio" name="kind" value="ספרייה / קיר TV"><span>ספרייה / קיר TV</span></label>
+    <label><input type="radio" name="kind" value="אחר"><span>אחר</span></label>
+   </fieldset>
+   <label class="fl full">ספרו לנו בכמה מילים על הפרויקט<textarea id="f-msg" name="msg"></textarea></label>
+   <label class="up full"><input type="file" id="f-file" multiple accept="image/*,.pdf"><span id="f-files">＋ יש שרטוט ממעצבת או תמונה של החלל? לחצו להוספה</span></label>
+   <div class="msg" id="f-out" role="status"></div>
+   <button class="btn full" type="submit">שליחה</button>
+  </div>
+ </form>
+ <aside class="cinfo">
+  <h3>פרטי התקשרות</h3>
+  <div class="row"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><small>טלפון</small><b dir="ltr">050-000-0000</b></div></div>
+  <div class="row"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><small>מייל</small><b>hello@ozwoods.co.il</b></div></div>
+  <div class="row"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><small>שעות פעילות</small><b>א׳–ה׳, 07:30–17:00</b></div></div>
+  <div class="row"><div class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11 12 4l9 7v9H3z"/><path d="M10 20v-6h4v6"/></svg></div><div><small>הנגרייה</small><b>אזור הנגרייה יעודכן</b></div></div>
+  <p class="ph">פרטי קשר לדוגמה עד שנקבל את האמיתיים.</p>
+  <a class="btn" href="#contact">לשיחה בוואטסאפ</a>
+ </aside>
+</section>
+<footer><a class="logo" href="#top"><i></i>OzWoods</a><ul><li><a href="#portfolio">עבודות</a></li><li><a href="#services">שירותים</a></li><li><a href="#process">תהליך</a></li><li><a href="#about">אודות</a></li><li><a href="#contact">צור קשר</a></li></ul><small>© OzWoods · נגרות פנים בהתאמה אישית</small></footer>
+</main>
+
+<dialog id="lb" aria-label="פרטי פרויקט"><div class="lb">
+ <div class="car" id="lbcar"></div>
+ <div class="lbside"><button class="x" id="lbx" aria-label="סגירה">✕</button><h3 id="lbt"></h3><div class="chip" id="lbs" style="align-self:flex-start"></div><dl id="lbd"></dl><a class="btn" href="#contact" id="lbc">רוצים משהו דומה? דברו איתנו</a></div>
+ <div class="thumbs" id="lbth"></div>
+</div></dialog>
+<script>{
+// SVG "renders" of indoor furniture used as placeholder photography in the mockups.
+let __n=0;
+function scene(type,P,o={}){
+  const id='s'+(++__n), seed=o.seed||(__n*7);
+  const crop=o.crop||[0,0,800,600];
+  const grainV=`<filter id="${id}gv" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.18 0.007" numOctaves="3" seed="${seed}"/><feColorMatrix values="0 0 0 0 ${P.gr[0]} 0 0 0 0 ${P.gr[1]} 0 0 0 0 ${P.gr[2]} 2.6 0 0 0 -1.05"/><feComposite in2="SourceGraphic" operator="in"/></filter>`;
+  const grainH=`<filter id="${id}gh" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.2" numOctaves="3" seed="${seed+3}"/><feColorMatrix values="0 0 0 0 ${P.gr[0]} 0 0 0 0 ${P.gr[1]} 0 0 0 0 ${P.gr[2]} 2.6 0 0 0 -1.05"/><feComposite in2="SourceGraphic" operator="in"/></filter>`;
+  const blur=`<filter id="${id}b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter><filter id="${id}b2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>`;
+  const light=`<radialGradient id="${id}l" cx="${P.lx||0.85}" cy="0.05" r="1.05"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".55" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></radialGradient>
+  <linearGradient id="${id}sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>`;
+  // wood panel: base + grain overlay + subtle shading
+  const W=(x,y,w,h,c,dir='v',rx=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="#fff" filter="url(#${id}g${dir})" opacity=".9"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}sh)"/>`;
+  const R=(x,y,w,h,c,extra='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" ${extra}/>`;
+  const shadow=(cx,cy,rx,ry,op=.35)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#000" opacity="${op}" filter="url(#${id}b)"/>`;
+  const fy=P.floorY||500;
+  let s=R(0,0,800,fy,P.wall);
+  // floor
+  if(P.floorWood){ s+=R(0,fy,800,100,P.floor)+`<g opacity=".35">`+W(0,fy,800,100,P.floor,"h")+`</g>`; for(let x=-40;x<800;x+=95) s+=`<path d="M${x} ${fy}L${x-30} 600" stroke="#000" stroke-opacity=".08"/>`;}
+  else s+=R(0,fy,800,100,P.floor);
+  s+=R(0,fy,800,2,'#000','opacity=".08"');
+  const wood=P.wood, dk=P.dark||'#222';
+  const handle=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(w,h)/2}" fill="${P.metal}"/>`;
+  if(type==='kitchen'){
+    // pendant lights
+    [300,500].forEach(x=>{s+=`<path d="M${x} 0V70" stroke="${dk}" stroke-width="1.5"/><path d="M${x-30} 96 Q${x} 58 ${x+30} 96Z" fill="${P.accent}"/><ellipse cx="${x}" cy="98" rx="22" ry="5" fill="#fff6d8" opacity=".9"/><ellipse cx="${x}" cy="130" rx="60" ry="40" fill="#fff2c4" opacity=".18" filter="url(#${id}b)"/>`});
+    s+=R(110,250,580,122,P.splash);
+    for(let i=0;i<9;i++) s+=`<path d="M110 ${262+i*13}H690" stroke="#000" stroke-opacity=".04"/>`;
+    s+=W(110,120,210,130,wood); s+=W(480,120,210,130,wood);
+    s+=`<path d="M215 120V250M585 120V250" stroke="#000" stroke-opacity=".25"/>`;
+    s+=W(330,196,140,9,wood,'h');
+    s+=`<circle cx="360" cy="184" r="12" fill="${P.ceramic}"/><rect x="384" y="166" width="16" height="30" rx="3" fill="${P.accent}"/><circle cx="430" cy="188" r="8" fill="${P.ceramic}" opacity=".8"/><path d="M445 196c0-20 12-30 18-34" stroke="#6f8a5c" stroke-width="3" fill="none"/>`;
+    s+=shadow(400,505,320,10,.4);
+    s+=W(110,384,580,110,wood);
+    s+=R(100,370,600,16,P.counter)+R(100,384,600,3,'#000','opacity=".15"');
+    s+=R(110,494,580,8,dk);
+    [255,400,545].forEach(x=>s+=`<path d="M${x} 387V494" stroke="#000" stroke-opacity=".28"/>`);
+    s+=`<path d="M110 420H690" stroke="#000" stroke-opacity=".22"/>`;
+    [182,327,472,617].forEach(x=>s+=handle(x-22,400,44,4));
+    // faucet + board
+    s+=`<path d="M560 370V330Q560 318 572 318H586V330" stroke="${P.metal}" stroke-width="5" fill="none"/>`+W(200,346,90,24,P.wood2||wood,'h',4);
+  }
+  if(type==='wardrobe'){
+    s+=shadow(400,505,280,10,.45);
+    s+=R(140,40,520,462,dk);
+    for(let i=0;i<3;i++) s+=W(143+i*129,43,126,456,wood);
+    // open section
+    s+=R(530,43,127,456,P.inner);
+    s+=`<path d="M536 90H651" stroke="${P.metal}" stroke-width="4"/>`;
+    const cl=[P.accent,P.ceramic,'#7b8a96','#b9a07c',P.accent];
+    cl.forEach((c,i)=>s+=`<path d="M${546+i*20} 92l-6 8h12z" fill="${P.metal}"/><rect x="${538+i*20}" y="100" width="18" height="${150-(i%2)*30}" rx="3" fill="${c}"/>`);
+    [300,360,420].forEach((y,j)=>{s+=W(530,y,127,6,wood,'h');for(let k=0;k<3;k++)s+=`<rect x="${545+k*35}" y="${y-18+(k%2)*4}" width="30" height="${18-(k%2)*4}" rx="2" fill="${cl[(k+j)%5]}" opacity=".9"/>`});
+    for(let i=0;i<3;i++) s+=handle(143+i*129+(i%2?8:110),200,5,130);
+    s+=`<ellipse cx="400" cy="560" rx="240" ry="28" fill="${P.rug}" opacity=".9"/>`;
+  }
+  if(type==='dresser'){
+    s+=`<rect x="280" y="70" width="240" height="180" fill="${P.ceramic}" stroke="${dk}" stroke-width="6"/><circle cx="430" cy="150" r="46" fill="${P.accent}" opacity=".85"/><path d="M300 210Q360 150 420 215T500 205" stroke="${dk}" stroke-width="3" fill="none"/>`;
+    s+=shadow(400,500,240,8,.4);
+    s+=`<path d="M200 470L190 500M600 470L610 500" stroke="${dk}" stroke-width="5"/>`;
+    s+=W(180,320,440,150,wood,'v',6);
+    s+=`<path d="M326 320V470M473 320V470M180 395H620" stroke="#000" stroke-opacity=".3"/>`;
+    for(let x=186;x<615;x+=9) s+=`<path d="M${x} 323V467" stroke="#000" stroke-opacity=".07"/>`;
+    [253,400,547].forEach(x=>{s+=`<circle cx="${x}" cy="357" r="5" fill="${P.metal}"/><circle cx="${x}" cy="432" r="5" fill="${P.metal}"/>`});
+    s+=W(172,312,456,10,P.wood2||wood,'h',3);
+    // lamp + vase
+    s+=`<ellipse cx="560" cy="210" rx="70" ry="60" fill="#fff4cf" opacity=".35" filter="url(#${id}b)"/><path d="M560 312V240" stroke="${dk}" stroke-width="3"/><path d="M528 240L540 190H580L592 240Z" fill="${P.ceramic}"/><ellipse cx="560" cy="310" rx="20" ry="4" fill="${dk}"/>`;
+    s+=`<path d="M235 312Q222 280 240 262H262Q278 280 265 312Z" fill="${P.accent}"/><path d="M250 262Q240 200 210 170M252 262Q262 190 300 160" stroke="#5c4a3a" stroke-width="2" fill="none"/>`;
+    s+=`<ellipse cx="400" cy="560" rx="260" ry="26" fill="${P.rug}" opacity=".9"/>`;
+  }
+  if(type==='tv'){
+    for(let x=440;x<700;x+=18) s+=W(x,0,13,fy,wood);
+    s+=R(150,170,280,160,'#111')+`<rect x="150" y="170" width="280" height="160" fill="url(#${id}l)" opacity=".5"/>`;
+    s+=shadow(400,450,300,8,.35);
+    s+=W(110,370,580,70,wood,'h',3);
+    s+=`<path d="M303 370V440M497 370V440" stroke="#000" stroke-opacity=".25"/>`;
+    s+=`<rect x="520" y="338" width="40" height="32" rx="4" fill="${P.ceramic}"/><rect x="570" y="350" width="70" height="20" rx="2" fill="${P.accent}"/><rect x="575" y="336" width="60" height="14" rx="2" fill="${P.ceramic}"/>`;
+    s+=`<path d="M150 500Q138 440 160 410H200Q222 440 210 500Z" fill="${P.accent}"/><g stroke="#55704a" stroke-width="7" stroke-linecap="round"><path d="M180 410Q150 330 110 300"/><path d="M182 410Q190 320 230 280"/><path d="M178 410Q130 380 100 380"/><path d="M184 410Q230 370 250 360"/></g>`;
+  }
+  s+=`<rect width="800" height="600" fill="url(#${id}l)"/>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${crop.join(' ')}" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block"><defs>${grainV}${grainH}${blur}${light}</defs>${s}</svg>`;
+}
+var PAL={
+  oak:{wall:'#ece6dc',floor:'#c9b79c',floorWood:true,wood:'#c79a6b',wood2:'#b9895a',gr:[.35,.2,.1],splash:'#f4f1ea',counter:'#e9e6e1',metal:'#2b2b2b',accent:'#c7a47e',ceramic:'#f7f3ec',dark:'#2b2622',inner:'#e3d8c8',rug:'#d9cfbf',lx:.85},
+  walnut:{wall:'#3a3632',floor:'#2a2725',floorWood:false,wood:'#6e4a32',wood2:'#5c3c27',gr:[.15,.08,.04],splash:'#2f2c29',counter:'#d8d2c8',metal:'#c9a55c',accent:'#b0783f',ceramic:'#e8e0d2',dark:'#161412',inner:'#4a3a2e',rug:'#4a433d',lx:.2},
+  sage:{wall:'#e9ebe3',floor:'#d8d0c2',floorWood:true,wood:'#8f9e86',wood2:'#c9a27a',gr:[.25,.3,.22],splash:'#f3f1ea',counter:'#f1ede6',metal:'#3a3a36',accent:'#d08a5f',ceramic:'#fbf8f1',dark:'#2d322b',inner:'#d8cdb9',rug:'#e2c9b0',lx:.8},
+  ivory:{wall:'#f1ede6',floor:'#bfa98a',floorWood:true,wood:'#ebe2d3',wood2:'#c49a6c',gr:[.8,.72,.62],splash:'#e7dfd3',counter:'#3b3835',metal:'#a8875a',accent:'#7c8b74',ceramic:'#ffffff',dark:'#3b3835',inner:'#d9c9b2',rug:'#cdbfae',lx:.7},
+  smoked:{wall:'#dcd6cd',floor:'#9c8a75',floorWood:true,wood:'#8a6446',wood2:'#6f4e36',gr:[.2,.12,.06],splash:'#ece7df',counter:'#f2f0ec',metal:'#1f1f1f',accent:'#3c4a52',ceramic:'#f4f0e8',dark:'#1f1f1f',inner:'#c8b49a',rug:'#b6a48f',lx:.3},
+};
+function swatch(c,seed,dir='v'){const id='w'+(++__n);const f=dir==='v'?'0.2 0.008':'0.008 0.2';return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><defs><filter id="${id}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="${f}" numOctaves="3" seed="${seed}"/><feColorMatrix values="0 0 0 0 .2 0 0 0 0 .12 0 0 0 0 .05 2.6 0 0 0 -1.05"/><feComposite in2="SourceGraphic" operator="in"/></filter><linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient></defs><rect width="300" height="300" fill="${c}"/><rect width="300" height="300" fill="#fff" filter="url(#${id})" opacity="${c==='#efe9df'?0:.85}"/><rect width="300" height="300" fill="url(#${id}g)"/></svg>`}
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sc=str=>{const [t,p,c,s]=str.split('|');return scene(t,PAL[p],{crop:c&&c!=='full'?c.split(',').map(Number):undefined,seed:+s||undefined})};
+$$('[data-scene]').forEach(el=>el.insertAdjacentHTML('afterbegin',sc(el.dataset.scene)));
+$$('[data-sw]').forEach(el=>{const [c,s]=el.dataset.sw.split('|');el.insertAdjacentHTML('afterbegin',swatch(c,+s))});
+
+const P=[
+ {c:'dresser',t:'שידה בגוון מרווה',s:'חזית מחורצת · ידיות פליז',sc:'dresser|sage',seed:5,cr:['full','160,280,480,300','380,300,220,280','240,40,360,300'],d:[['חדר','סלון'],['חומר','פורניר צבוע מרווה'],['גימור','צבע מט'],['עם מעצבת','כן']]},
+ {c:'closet',t:'ארון קיר עד התקרה',s:'אלון טבעי · נישת מדפים פתוחה',sc:'wardrobe|oak',seed:2,cr:['full','400,30,300,330','100,150,300,330','500,250,180,160','200,300,400,300','250,80,250,200'],d:[['חדר','חדר שינה הורים'],['חומר','פורניר אלון'],['גימור','לכה מט'],['עם מעצבת','לא']]},
+ {c:'kitchen',t:'מטבח שמנת ושיש כהה',s:'לפי תוכנית מעצבת',sc:'kitchen|ivory',seed:7,cr:['full','90,180,620,420','480,300,240,200','100,80,300,260','200,330,300,200'],d:[['חדר','מטבח'],['חומר','חזיתות צבועות'],['משטח','אבן כהה'],['עם מעצבת','כן']]},
+ {c:'wall',t:'מזנון צף וקיר רבאפות',s:'אלון טבעי',sc:'tv|oak',seed:3,cr:['full','400,0,300,500','100,300,600,200'],d:[['חדר','סלון'],['חומר','אלון מלא ופורניר'],['גימור','שמן טבעי'],['עם מעצבת','לא']]},
+ {c:'closet',t:'חדר ארונות באגוז',s:'אגוז אמריקאי · ידיות פליז',sc:'wardrobe|walnut',seed:9,cr:['full','400,30,300,330','140,40,260,300','500,250,180,160','140,300,520,250'],d:[['חדר','חדר ארונות'],['חומר','פורניר אגוז אמריקאי'],['גימור','שמן מט'],['עם מעצבת','כן']]},
+ {c:'dresser',t:'קונסולה לכניסה',s:'אגוז · רגלי מתכת',sc:'dresser|walnut',seed:4,cr:['full','160,280,480,300','480,160,160,160'],d:[['חדר','כניסה'],['חומר','אגוז אמריקאי'],['גימור','שמן מט'],['עם מעצבת','לא']]}
+];
+const slides=p=>p.cr.map((c,i)=>`<div class="sl" data-i="${i}" role="group" aria-label="תמונה ${i+1} מתוך ${p.cr.length}">${sc(p.sc+'|'+c+'|'+p.seed)}</div>`).join('');
+const carHTML=p=>`<div class="track" tabindex="0" aria-label="תמונות של ${p.t}">${slides(p)}</div><button class="ar pv" aria-label="התמונה הקודמת">→</button><button class="ar nx" aria-label="התמונה הבאה">←</button><span class="cnt">1 / ${p.cr.length}</span><div class="dots">${p.cr.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`;
+
+function wire(car,onChange){
+ const tr=$('.track',car),sl=$$('.sl',tr),pv=$('.pv',car),nx=$('.nx',car),cnt=$('.cnt',car),dots=$$('.dots i',car);let cur=0;
+ const set=i=>{cur=i;cnt.textContent=`${i+1} / ${sl.length}`;dots.forEach((d,k)=>d.classList.toggle('on',k===i));pv.disabled=i===0;nx.disabled=i===sl.length-1;if(onChange)onChange(i)};
+ const go=(i,inst)=>{i=Math.max(0,Math.min(sl.length-1,i));const r=sl[i].getBoundingClientRect(),q=tr.getBoundingClientRect();tr.scrollBy({left:r.left-q.left,behavior:inst||reduce?'auto':'smooth'});set(i)};
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(+e.target.dataset.i)}),{root:tr,threshold:.6});
+ sl.forEach(s=>io.observe(s));
+ pv.onclick=()=>go(cur-1);nx.onclick=()=>go(cur+1);
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(cur+1)}else if(e.key==='ArrowRight'){e.preventDefault();go(cur-1)}});
+ set(0);return {go};
+}
+const cards=$('#cards');
+cards.innerHTML=P.map((p,k)=>`<article class="card" data-c="${p.c}" data-k="${k}"><div class="car">${carHTML(p)}</div><div class="info"><div><h3>${p.t}</h3><p>${p.s}</p></div><span class="chip">${p.cr.length} זוויות</span></div></article>`).join('');
+$$('.card .car').forEach(c=>wire(c));
+
+$$('.chips button').forEach(b=>b.onclick=()=>{$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;$$('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.c===f))});
+
+const dlg=$('#lb'),lbcar=$('#lbcar');
+const openLb=(k,i)=>{const p=P[k];
+ $('#lbt').textContent=p.t;$('#lbs').textContent=p.s;$('#lbd').innerHTML=p.d.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+ lbcar.innerHTML=carHTML(p);
+ $('#lbth').innerHTML=p.cr.map((c,j)=>`<button aria-label="תמונה ${j+1}">${sc(p.sc+'|'+c+'|'+p.seed)}</button>`).join('');
+ const th=$$('#lbth button');
+ if(typeof dlg.showModal==='function')dlg.showModal();else dlg.setAttribute('open','');
+ const c=wire(lbcar,j=>th.forEach((b,m)=>b.classList.toggle('on',m===j)));
+ th.forEach((b,j)=>b.onclick=()=>c.go(j));
+ requestAnimationFrame(()=>{c.go(i,true);$('.track',lbcar).focus()});
+};
+cards.addEventListener('click',e=>{const s=e.target.closest('.sl');if(s)openLb(+s.closest('.card').dataset.k,+s.dataset.i)});
+const closeLb=()=>{if(dlg.close)dlg.close();else dlg.removeAttribute('open')};
+$('#lbx').onclick=closeLb;$('#lbc').addEventListener('click',closeLb);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeLb()});
+
+const nv=$('nav'),bg=$('.burger');
+bg.onclick=()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'סגירת תפריט':'פתיחת תפריט')};
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label','פתיחת תפריט')}));
+const navL=$$('.links a:not(.mcta)');
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navL.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['portfolio','services','process','materials','about','contact'].forEach(id=>sio.observe(document.getElementById(id)));
+
+const fi=$('#f-file'),fdef=$('#f-files').textContent;
+fi.onchange=()=>{$('#f-files').textContent=fi.files.length?'נבחרו: '+[...fi.files].map(f=>f.name).join(', '):fdef};
+$('#form').addEventListener('submit',e=>{e.preventDefault();const out=$('#f-out'),n=$('#f-name').value.trim(),ph=$('#f-phone').value.replace(/\D/g,'');
+ out.className='msg';
+ if(!n||ph.length<9){out.textContent='כדי שנוכל לחזור אליכם, מלאו שם ומספר טלפון.';out.classList.add('err');(n?$('#f-phone'):$('#f-name')).focus();return}
+ out.textContent=`תודה ${n}! זו גרסת תצוגה של האתר, והטופס עוד לא מחובר לשליחה. באתר הסופי הפנייה תגיע ישירות לנגרייה.`;out.classList.add('show')});
+}</script>
+</body></html>
